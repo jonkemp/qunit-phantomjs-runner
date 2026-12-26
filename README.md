@@ -1,5 +1,7 @@
 # PhantomJS Runner QUnit Plugin ![Build Status](https://github.com/jonkemp/qunit-phantomjs-runner/actions/workflows/main.yml/badge.svg?branch=master)
 
+> **Deprecated/archived:** PhantomJS is EOL. For Gulp + QUnit on headless Chromium, use [`gulp-qunit@rc`](https://github.com/jonkemp/gulp-qunit) (Playwright). The npm package remains published for existing `gulp-qunit@3.x` users.
+
 > A PhantomJS-powered headless test runner, providing basic console output for QUnit tests.
 
 The runner requires [PhantomJS](http://phantomjs.org/). If you don't want to deal with installing PhantomJS or using Grunt to run your tests, try [node-qunit-phantomjs](https://github.com/jonkemp/node-qunit-phantomjs).
